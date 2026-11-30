@@ -2,6 +2,144 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "weekly:2026-W49:3",
+      "source": "weekly",
+      "periodKey": "2026-W49:3",
+      "drawnAt": "2026-11-30T04:23:57.568Z",
+      "deadlineAt": "2026-12-21T04:23:57.568Z",
+      "chart": {
+        "songId": "sega-1581-6g7wbf",
+        "sourceSongId": "1581",
+        "title": "Counselor",
+        "artist": "DECO*27 feat.echo",
+        "genre": "オンゲキ＆CHUNITHM",
+        "version": "PiNK",
+        "versionCode": "16000",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/21a91e5c9a5da58a.png",
+        "available": true,
+        "chartId": "sega-1581-6g7wbf:STD:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "12",
+        "internalLevel": null,
+        "type": "STD"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1576816040153841797",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W49:2",
+      "source": "weekly",
+      "periodKey": "2026-W49:2",
+      "drawnAt": "2026-11-30T04:23:57.568Z",
+      "deadlineAt": "2026-12-21T04:23:57.568Z",
+      "chart": {
+        "songId": "sega-1230-u88buz",
+        "sourceSongId": "1230",
+        "title": "雲外蒼電 -Dreaming Voltage-",
+        "artist": "adaptor vs DRIVE.",
+        "genre": "maimai",
+        "version": "CiRCLE",
+        "versionCode": "26008",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/02dd6a5eb800fbbf.png",
+        "available": true,
+        "chartId": "sega-1230-u88buz:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13+",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1576816039310794819",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W49:1",
+      "source": "weekly",
+      "periodKey": "2026-W49:1",
+      "drawnAt": "2026-11-30T04:23:57.568Z",
+      "deadlineAt": "2026-12-21T04:23:57.568Z",
+      "chart": {
+        "songId": "sega-183-14ln2y8",
+        "sourceSongId": "183",
+        "title": "ラプラスショコラ",
+        "artist": "Kai",
+        "genre": "niconico＆ボーカロイド",
+        "version": "CiRCLE",
+        "versionCode": "26014",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/130694f9747295ff.png",
+        "available": true,
+        "chartId": "sega-183-14ln2y8:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1576816038383984801",
+      "discordDeletedAt": null
+    },
+    {
       "id": "weekly:2026-W48-manual-2026-11-23T15-52-23-488Z-3",
       "source": "weekly",
       "periodKey": "2026-W48-manual-2026-11-23T15-52-23-488Z-3",
@@ -321,7 +459,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1569182596607516814",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-11-30T04:23:57.568Z"
     },
     {
       "id": "weekly:2026-W46:2",
@@ -367,7 +505,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1569182595814654085",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-11-30T04:23:57.568Z"
     },
     {
       "id": "weekly:2026-W46:1",
@@ -413,7 +551,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1569182595072397353",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-11-30T04:23:57.568Z"
     },
     {
       "id": "weekly:2026-W45:3",
