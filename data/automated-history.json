@@ -2,6 +2,53 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "monthly:2026-12:1",
+      "source": "monthly",
+      "periodKey": "2026-12:1",
+      "drawnAt": "2026-12-01T11:58:54.904Z",
+      "deadlineAt": "2026-12-22T11:58:54.904Z",
+      "chart": {
+        "songId": "sega-724-uwlsd3",
+        "sourceSongId": "724",
+        "title": "Antikythera [Vocal Version]",
+        "artist": "technoplanet feat. 木下珠子",
+        "genre": "ゲーム＆バラエティ",
+        "version": "MAGiCAL",
+        "versionCode": "27000",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/776e3be01d1477f3.png",
+        "available": true,
+        "chartId": "sega-724-uwlsd3:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "14",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "SSS+",
+      "filters": {
+        "difficulties": [
+          "MASTER",
+          "Re:MASTER"
+        ],
+        "levelMin": "14",
+        "levelMax": "15",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 6,
+        "days": 180,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1577292918811525221",
+      "discordDeletedAt": null
+    },
+    {
       "id": "weekly:2026-W49:3",
       "source": "weekly",
       "periodKey": "2026-W49:3",
