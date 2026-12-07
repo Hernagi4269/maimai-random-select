@@ -2,6 +2,144 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "weekly:2026-W50:3",
+      "source": "weekly",
+      "periodKey": "2026-W50:3",
+      "drawnAt": "2026-12-07T04:24:36.770Z",
+      "deadlineAt": "2026-12-28T04:24:36.770Z",
+      "chart": {
+        "songId": "sega-19-1qf4zfr",
+        "sourceSongId": "19",
+        "title": "うたかたよいかないで",
+        "artist": "HIMEHINA",
+        "genre": "POPS＆アニメ",
+        "version": "CiRCLE PLUS",
+        "versionCode": "26506",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/17b2fa631b0824d7.png",
+        "available": true,
+        "chartId": "sega-19-1qf4zfr:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1579352918899818517",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W50:2",
+      "source": "weekly",
+      "periodKey": "2026-W50:2",
+      "drawnAt": "2026-12-07T04:24:36.770Z",
+      "deadlineAt": "2026-12-28T04:24:36.770Z",
+      "chart": {
+        "songId": "sega-486-m2qagt",
+        "sourceSongId": "486",
+        "title": "深海少女",
+        "artist": "ゆうゆ",
+        "genre": "niconico＆ボーカロイド",
+        "version": "GreeN PLUS",
+        "versionCode": "13011",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/74f1d3bb32ce7d30.png",
+        "available": true,
+        "chartId": "sega-486-m2qagt:STD:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13",
+        "internalLevel": null,
+        "type": "STD"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1579352918132269119",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W50:1",
+      "source": "weekly",
+      "periodKey": "2026-W50:1",
+      "drawnAt": "2026-12-07T04:24:36.770Z",
+      "deadlineAt": "2026-12-28T04:24:36.770Z",
+      "chart": {
+        "songId": "sega-617-2eg1x9",
+        "sourceSongId": "617",
+        "title": "魔理沙は大変なものを盗んでいきました",
+        "artist": "ARM＋夕野ヨシミ(IOSYS)feat. 藤咲かりん",
+        "genre": "東方Project",
+        "version": "GreeN",
+        "versionCode": "12002",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/d542e0accb085302.png",
+        "available": true,
+        "chartId": "sega-617-2eg1x9:STD:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13",
+        "internalLevel": null,
+        "type": "STD"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1579352917163515928",
+      "discordDeletedAt": null
+    },
+    {
       "id": "monthly:2026-12:1",
       "source": "monthly",
       "periodKey": "2026-12:1",
@@ -368,7 +506,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1571720332212048045",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-12-07T04:24:36.770Z"
     },
     {
       "id": "weekly:2026-W47:2",
@@ -414,7 +552,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1571720329028440198",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-12-07T04:24:36.770Z"
     },
     {
       "id": "weekly:2026-W47:1",
@@ -460,7 +598,7 @@
       },
       "exclusionRelaxed": false,
       "discordMessageId": "1571720328072134687",
-      "discordDeletedAt": null
+      "discordDeletedAt": "2026-12-07T04:24:36.770Z"
     },
     {
       "id": "weekly:2026-W46:3",
