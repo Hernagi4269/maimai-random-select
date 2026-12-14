@@ -2,6 +2,144 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "weekly:2026-W51:3",
+      "source": "weekly",
+      "periodKey": "2026-W51:3",
+      "drawnAt": "2026-12-14T10:54:56.447Z",
+      "deadlineAt": "2027-01-04T10:54:56.447Z",
+      "chart": {
+        "songId": "sega-1040-oet6sn",
+        "sourceSongId": "1040",
+        "title": "ルミネイション",
+        "artist": "Room97 feat.藍来いあ.",
+        "genre": "maimai",
+        "version": "MAGiCAL",
+        "versionCode": "27005",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/4af6e15adafca06b.png",
+        "available": true,
+        "chartId": "sega-1040-oet6sn:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13+",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1581987863224909855",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W51:2",
+      "source": "weekly",
+      "periodKey": "2026-W51:2",
+      "drawnAt": "2026-12-14T10:54:56.447Z",
+      "deadlineAt": "2027-01-04T10:54:56.447Z",
+      "chart": {
+        "songId": "sega-107-cxidb9",
+        "sourceSongId": "107",
+        "title": "jelly",
+        "artist": "capsule [cover]",
+        "genre": "POPS＆アニメ",
+        "version": "maimai",
+        "versionCode": "10000",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/a04ffc79950a73a2.png",
+        "available": true,
+        "chartId": "sega-107-cxidb9:STD:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "12",
+        "internalLevel": null,
+        "type": "STD"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1581987861677211760",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W51:1",
+      "source": "weekly",
+      "periodKey": "2026-W51:1",
+      "drawnAt": "2026-12-14T10:54:56.447Z",
+      "deadlineAt": "2027-01-04T10:54:56.447Z",
+      "chart": {
+        "songId": "sega-1134-jwiq9f",
+        "sourceSongId": "1134",
+        "title": "でらっくmaimai♪てんてこまい!",
+        "artist": "やしきん feat.でらっくま(CV:三森すずこ)",
+        "genre": "maimai",
+        "version": "でらっくす",
+        "versionCode": "20000",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/461917094fed4012.png",
+        "available": true,
+        "chartId": "sega-1134-jwiq9f:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "12+",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1581987860138033217",
+      "discordDeletedAt": null
+    },
+    {
       "id": "weekly:2026-W50:3",
       "source": "weekly",
       "periodKey": "2026-W50:3",
