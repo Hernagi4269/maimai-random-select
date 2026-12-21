@@ -2,6 +2,144 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "weekly:2026-W52:3",
+      "source": "weekly",
+      "periodKey": "2026-W52:3",
+      "drawnAt": "2026-12-21T02:25:47.129Z",
+      "deadlineAt": "2027-01-11T02:25:47.129Z",
+      "chart": {
+        "songId": "sega-1022-15ssf5",
+        "sourceSongId": "1022",
+        "title": "シアトリカル・ケース",
+        "artist": "ユリイ・カノン feat.ウォルピスカーター&まひる",
+        "genre": "maimai",
+        "version": "Splash",
+        "versionCode": "21004",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/63a6907f7c15e040.png",
+        "available": true,
+        "chartId": "sega-1022-15ssf5:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "12+",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1584396444423426101",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W52:2",
+      "source": "weekly",
+      "periodKey": "2026-W52:2",
+      "drawnAt": "2026-12-21T02:25:47.129Z",
+      "deadlineAt": "2027-01-11T02:25:47.129Z",
+      "chart": {
+        "songId": "sega-67-1xu1etf",
+        "sourceSongId": "67",
+        "title": "偉大なる悪魔は実は大天使パトラちゃん様なのだ！",
+        "artist": "周防パトラ",
+        "genre": "POPS＆アニメ",
+        "version": "BUDDiES PLUS",
+        "versionCode": "24512",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/1a0ffd5bf37e729f.png",
+        "available": true,
+        "chartId": "sega-67-1xu1etf:DX:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13+",
+        "internalLevel": null,
+        "type": "DX"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1584396443458998308",
+      "discordDeletedAt": null
+    },
+    {
+      "id": "weekly:2026-W52:1",
+      "source": "weekly",
+      "periodKey": "2026-W52:1",
+      "drawnAt": "2026-12-21T02:25:47.129Z",
+      "deadlineAt": "2027-01-11T02:25:47.129Z",
+      "chart": {
+        "songId": "sega-642-zwxc7v",
+        "sourceSongId": "642",
+        "title": "Phantasm Brigade",
+        "artist": "Silver Forest",
+        "genre": "東方Project",
+        "version": "MURASAKi",
+        "versionCode": "18021",
+        "imageUrl": "https://maimaidx.jp/maimai-mobile/img/Music/77d6fd3a8d00326a.png",
+        "available": true,
+        "chartId": "sega-642-zwxc7v:STD:MASTER",
+        "difficulty": "MASTER",
+        "displayLevel": "13",
+        "internalLevel": null,
+        "type": "STD"
+      },
+      "achievement": "AP",
+      "filters": {
+        "difficulties": [
+          "MASTER"
+        ],
+        "levelMin": "12",
+        "levelMax": "13+",
+        "types": [
+          "STD",
+          "DX"
+        ],
+        "genres": [],
+        "versions": []
+      },
+      "exclusion": {
+        "unit": "song",
+        "recentCount": 12,
+        "days": 84,
+        "relaxWhenEmpty": true
+      },
+      "exclusionRelaxed": false,
+      "discordMessageId": "1584396442620137563",
+      "discordDeletedAt": null
+    },
+    {
       "id": "weekly:2026-W51:3",
       "source": "weekly",
       "periodKey": "2026-W51:3",
